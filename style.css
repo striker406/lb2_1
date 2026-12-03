@@ -1,0 +1,82 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #1a4d80;
+  color: white;
+  padding: 10px 20px;
+}
+
+nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  background-color: #333;
+  overflow: hidden;
+}
+
+nav li {
+  float: left;
+}
+
+nav a {
+  display: block;
+  color: white;
+  padding: 10px 15px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  background-color: #555;
+}
+
+main {
+  padding: 0 20px;
+}
+
+section {
+  clear: both;
+}
+
+#languages img {
+  float: left;
+  width: 250px;
+  margin: 0 15px 10px 0;
+}
+
+footer {
+  padding: 0 20px;
+}
+
+.tabs {
+  width: 300px;
+  background-color: white;
+  padding: 5px;
+}
+
+.tabs input {
+  display: none;
+}
+
+.tabs label {
+  cursor: pointer;
+}
+
+.tabs input:checked + label {
+  background-color: black;
+  color: white;
+}
+
+.tab-content {
+  display: none;
+  padding: 0 10px;
+}
+
+#tab1:checked ~ #content1,
+#tab2:checked ~ #content2,
+#tab3:checked ~ #content3 {
+  display: block;
+}

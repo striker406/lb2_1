@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <title>Лабораторна робота 2</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    h2 {
+      color: #1a4d80;
+    }
+    .quote {
+      position: relative;
+      left: 20px;
+      width: 400px;
+      background-color: #ffeeba;
+      padding: 10px;
+    }
+    .badge {
+      position: absolute;
+      top: -10px;
+      right: -10px;
+      background-color: red;
+      color: white;
+      padding: 2px 6px;
+    }
+    #up {
+      position: fixed;
+      right: 20px;
+      bottom: 20px;
+      background-color: #1a4d80;
+      color: white;
+      padding: 8px 12px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header id="top">
+    <h1>Мови програмування</h1>
+  </header>
+  <nav>
+    <ul>
+      <li><a href="#languages">Мови</a></li>
+      <li><a href="#quote">Цитата</a></li>
+      <li><a href="#tabs">Вкладки</a></li>
+    </ul>
+  </nav>
+  <main>
+    <section id="languages">
+      <h2>Популярні мови програмування</h2>
+      <img src="picture.jpeg" alt="Картинка з програмування">
+      <p><b>C++</b> - компільована мова, яку часто використовують для системного програмування, ігор та програм, де важлива швидкість.</p>
+      <p><b>Python</b> - мова з простим синтаксисом, яку використовують для автоматизації, аналізу даних та веб-розробки.</p>
+      <p><b>JavaScript</b> - мова, яка виконується в браузері і робить веб-сторінки інтерактивними.</p>
+    </section>
+    <section id="quote">
+      <h2>Цитата</h2>
+      <div class="quote">
+        <span class="badge">NEW</span>
+        <p>Найкращий спосіб вивчити мову програмування - писати на ній код щодня.</p>
+      </div>
+    </section>
+    <section id="tabs">
+      <h2>Вкладки</h2>
+      <div class="tabs">
+        <input type="radio" name="tab" id="tab1" checked>
+        <label for="tab1">Вкладка 1</label>
+        <input type="radio" name="tab" id="tab2">
+        <label for="tab2">Вкладка 2</label>
+        <input type="radio" name="tab" id="tab3">
+        <label for="tab3">Вкладка 3</label>
+        <div class="tab-content" id="content1">
+          <h3>sample content 1</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore.</p>
+        </div>
+        <div class="tab-content" id="content2">
+          <h3>sample content 2</h3>
+          <p>Pellentesque hendrerit, lorem luctus porttitor vestibulum, eros sapien mattis libero, euismod congue neque nisi at ipsum.</p>
+        </div>
+        <div class="tab-content" id="content3">
+          <h3>sample content 3</h3>
+          <p>Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <p style="color: gray; font-style: italic;">Лабораторна робота №2, Приймак Дмитро, КІУКІ-24-1</p>
+  </footer>
+  <a href="#top" id="up">Вгору</a>
+</body>
+</html>
